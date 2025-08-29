@@ -1,0 +1,15 @@
+{
+    "eye_closure_threshold": 0.5,
+    "head_tilt_sensitivity": 0.19999999999999996,
+    "phone_detection": true,
+    "food_detection": true,
+    "alert_volume": 0.5,
+    "alert_sound_file": "C:/Users/alian/Desktop/projects/versions/DBAS-main ver 9/alert sound/Panic Alarm Sound Effect.mp3",
+    "camera_id": "0",
+    "resolution": "640x480",
+    "target_fps": 60,
+    "alert_cooldown": 1.5,
+    "auto_record": true,
+    "debug_mode": true,
+    "performance_mode": true
+}
